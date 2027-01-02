@@ -1,4 +1,4 @@
-![Think Python Cover](https://drive.google.com/file/d/1COrctMG5oyecaze1WzuQTesIn_h0PDO-/view?usp=sharing)
+![Cover Image](https://drive.google.com/file/d/1COrctMG5oyecaze1WzuQTesIn_h0PDO-/view?usp=drive_link)
 
 # Think Python — 3rd Edition
 
